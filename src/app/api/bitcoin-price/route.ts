@@ -46,5 +46,8 @@ export const GET = withX402(
     },
     description: "Current Bitcoin price in USD",
   },
-  resourceServer
+  resourceServer,
+  undefined,
+  undefined,
+  false
 );
